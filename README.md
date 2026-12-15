@@ -1,4 +1,4 @@
-### Hi, I'm gtx-Guess 👋
+### Hi, I'm Tigran (gtx-Guess) 👋
 
 I'm a full-stack developer who builds apps for real people, mostly my family and myself, and self-hosts them on a home server (Proxmox, Docker, Nginx Proxy Manager). Portfolio: **[tdnet.xyz](https://tdnet.xyz)**
 
